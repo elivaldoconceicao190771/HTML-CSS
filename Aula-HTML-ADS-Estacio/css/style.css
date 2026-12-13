@@ -1,0 +1,7 @@
+body {
+    background-image: url("../imagem/campo-verde.jpg");
+    background-size: cover;
+    padding: 40%;
+    margin-bottom: 50px;
+    background-repeat: no-repeat;
+}
