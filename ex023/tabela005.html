@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            width: 400px;
+            border-collapse: collapse;
+
+        }
+
+        caption {
+            font-size: 1.3em;
+            font-weight: bolder;
+            padding: 8px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        .cnome {
+            background-color: green;
+        }
+
+        .cgrupo {
+            background-color: yellow;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Exercícios de Tabela</h1>
+    <table>
+        <colgroup>
+            <col class="cnome">
+            <col class="cgrupo" span="2">
+            <col class="cprof">
+        </colgroup>
+        <caption>Cadastro</caption>
+        <tr>
+            <th scope="col">Nome</th>
+            <th scope="col">Sexo</th>
+            <th scope="col">Idade</th>
+            <th scope="col">Profissão</th>
+        </tr>
+        <tr>
+            <td>Ana Maria</td>
+            <td>F</td>
+            <td>25</td>
+            <td>Jornalista</td>
+        </tr>
+        <tr>
+            <td>Osvaldo Neto</td>
+            <td>M</td>
+            <td>45</td>
+            <td>Policial Militar</td>
+        </tr>
+        <tr>
+            <td>Elivaldo Conceição</td>
+            <td>M</td>
+            <td>55</td>
+            <td>Programador</td>
+        </tr>
+        <tr>
+            <td>Rosemeire Lima</td>
+            <td>F</td>
+            <td>55</td>
+            <td>Esteticista</td>
+        </tr>
+        <tr>
+            <td>Pedro Rangel</td>
+            <td>M</td>
+            <td>45</td>
+            <td>Jornalista</td>
+        </tr>
+        <tr>
+            <td>Isabele Conceição</td>
+            <td>F</td>
+            <td>22</td>
+            <td>Enfermeira</td>
+        </tr>
+    </table>
+</body>
+</html>
