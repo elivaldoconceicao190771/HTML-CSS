@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e6e6e6;
+            margin: 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+            border: 1px solid #333;
+            background-color: #f2f2f2;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 6px 10px;
+            text-align: center;
+        }
+
+        thead th {
+            background-color: #444;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        thead tr:first-child th {
+            padding: 12px 14px;
+        }
+
+        .area {
+            background-color: #f2f2f2;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .disciplina {
+            text-align: left;
+            background-color: #fff;
+        }
+
+        td {
+            background-color: #fff;
+            min-width: 50px;
+        }
+
+        tr.media th {
+            background-color: #666;
+            color: #fff;
+            text-align: left;
+        }
+
+        tr.media td {
+            background-color: #444;
+            color: #fff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabela Geral Fim do Módulo</h1>
+    <caption>Tabela Final</caption>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">Àrea</th>
+                <th rowspan="2">Disciplina</th>
+                <th colspan="2">Notas</th>
+                <th rowspan="2">Média</th>
+            </tr>
+            <tr>
+                <th>Nota 1</th>
+                <th>Nota 2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th class="area" rowspan="4">Exatas</th>
+                <td class="disciplina">Matemática</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="disciplina">Física</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="disciplina">Química</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="disciplina">Biologia</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr class="media">
+                <th colspan="4">Média de Exatas</th>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <th class="area" rowspan="2">Humanas</th>
+                <td class="disciplina">História</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="disciplina">Geografia</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr class="media">
+                <th colspan="4">Média de Humanas</th>
+                <td>0.0</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
